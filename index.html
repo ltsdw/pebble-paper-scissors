@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="assets/css/ex001/stylesheet.css" />
+        <script type="module" src="assets/js/ex001/main.js"></script>
+        <title>Pebble Paper Scissors</title>
+    </head>
+    <body>
+        <div id="game_overlay">
+            <div class="separator" id="header_div">
+                <header id="main_header"><h1>Pebble Paper Scissors</h1></header>
+            </div>
+
+            <div class="separator" id="ai_field">
+                <div class="round_separator" id="ai_rock_div">
+                    <img id="ai_rock" src="assets/img/ex001/rock.webp" />
+                    <!-- https://www.deviantart.com/thecatrizable/art/Biboo-mascot-Pebble-1123427381 -->
+                </div>
+                <div class="round_separator" id="ai_paper_div">
+                    <img id="ai_paper" src="assets/img/ex001/paper.webp" />
+                </div>
+                <div class="round_separator" id="ai_scissors_div">
+                    <img id="ai_scissors" src="assets/img/ex001/scissor.webp" />
+                </div>
+            </div>
+
+            <div class="separator" id="battle_field">
+                <div class="round_separator" id="middle_field">
+                    <div class="round_separator" id="ai_choice"><img id="ai_choice_img"></img></div>
+                    <div class="round_separator" id="player_choice"><img id="player_choice_img"></img></div>
+                </div>
+            </div>
+
+            <div class="separator" id="player_field">
+                <div class="round_separator" id="player_rock_div">
+                    <img
+                        class="choice_image"
+                        id="player_rock"
+                        src="assets/img/ex001/rock.webp"
+                    />
+                </div>
+
+                <div class="round_separator" id="player_paper_div">
+                    <img
+                        class="choice_image"
+                        id="player_paper"
+                        src="assets/img/ex001/paper.webp"
+                    />
+                </div>
+
+                <div class="round_separator" id="player_scissors_div">
+                    <img
+                        class="choice_image"
+                        id="player_scissors"
+                        src="assets/img/ex001/scissor.webp"
+                    />
+                </div>
+            </div>
+
+            <footer id="main_footer">LTSDW&copy;</footer>
+        </div>
+
+        <div id="result_overlay"><div id="text_message"></div></div>
+    </body>
+</html>
